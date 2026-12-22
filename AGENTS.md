@@ -72,5 +72,5 @@ count as semantic progress.
   and a contradiction audit.
 - Before calling a search space exhausted, list what was tested and what was not.
   The June study declared every number system closed without trying a tangent.
-- What could change the current account: a statement from CipSoft, a dated
-  original, or a fixed rule that predicts an independently checkable passage.
+- What could change the current account: a statement from CipSoft, an original
+  older than the 2004 and 2005 copies, or a fixed rule that predicts an independently checkable passage.

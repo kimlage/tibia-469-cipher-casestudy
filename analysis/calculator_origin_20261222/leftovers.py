@@ -4,18 +4,18 @@ Remove every run of `known` or more digits found on the four displays. Rewrite w
 pieces of a set of displays, counting pieces: fewer pieces mean a better fit. Compare the displays
 started from 1 with the same chain started from other numbers and with shuffled displays.
 
-Standard library only. Takes about a minute:
+Standard library only, a few seconds:
     python3 analysis/calculator_origin_20261222/leftovers.py > /tmp/leftovers.json
 """
 import json
 from random import Random
 
-from verify import BOOKS, screens, windows
+from verify import BOOKS, OTHER_STARTS, screens, windows
 
 LONGEST = 12
 
 
-def leftovers(real, known, shortest):
+def leftovers(real, known):
     vocabulary = set().union(*(windows(s, known) for s in real))
     found = set()
     for book in BOOKS.values():
@@ -24,7 +24,7 @@ def leftovers(real, known, shortest):
             if book[i:i + known] in vocabulary:
                 marked[i:i + known] = [True] * known
         text = "".join("." if m else digit for m, digit in zip(marked, book))
-        found.update(part for part in text.split(".") if len(part) >= shortest)
+        found.update(filter(None, text.split(".")))
     return sorted(a for a in found if not any(a != b and a in b for b in found))
 
 
@@ -46,11 +46,11 @@ def pieces(texts, displays):
 def main():
     rng = Random(469)
     real = list(screens(1).values())
-    others = [list(screens(n).values()) for n in range(2, 1000) if n % 45 and n % 180 not in (1, 179)]
+    others = [list(screens(n).values()) for n in OTHER_STARTS]
     shuffled = [["".join(rng.sample(s, len(s))) for s in real] for _ in range(1000)]
     out = []
-    for known, shortest in ((5, 8), (4, 6)):
-        texts = leftovers(real, known, shortest)
+    for known in (5, 4):
+        texts = leftovers(real, known)
         rivals = sorted(pieces(texts, s) for s in others)
         null = sorted(pieces(texts, s) for s in shuffled)
         out.append({"removed_matches_of_at_least": known, "leftovers": len(texts), "digits": sum(map(len, texts)),

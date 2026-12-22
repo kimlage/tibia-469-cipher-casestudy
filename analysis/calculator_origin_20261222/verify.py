@@ -23,11 +23,13 @@ SEED = 469
 
 KHAROS = ("5159564611414519058452176521972783046487963661252757896721277889438872785726118576421761458895219618"
           "0031651288899751121615127215196805970")
-# Spoken by A Wrinkled Bonelord (Hellgate library) and by Chayenne (interview, 2009).
-OLD_SPEECH = {"A Wrinkled Bonelord 1": "485611800364197", "A Wrinkled Bonelord 2": "78572611857643646724",
-              "Chayenne 1": "114514519485611451908304576512282177", "Chayenne 2": "6612527570584"}
+# tan repeats every 180 degrees and mirrors, so only starts between 0 and 90 give different displays.
+OTHER_STARTS = [Decimal(n) / 10 for n in range(1, 900) if n not in (10, 450)]
+# Long strings spoken by A Wrinkled Bonelord (Hellgate library) and by Chayenne (interview, 2009).
+SPEECH_IN_BOOKS = {"A Wrinkled Bonelord 1": "485611800364197", "A Wrinkled Bonelord 2": "78572611857643646724",
+                   "Chayenne 1": "114514519485611451908304576512282177", "Chayenne 2": "6612527570584"}
 # Numeric speech that does not occur in the books, in the groups used by its sources.
-LATER_SPEECH = {who: groups.replace(" ", "") for who, groups in {
+OTHER_SPEECH = {who: groups.replace(" ", "") for who, groups in {
     "Knightmare": "3478 67 90871 97664 3466 0 345",
     "The Evil Eye": "653 768 764",
     "Elder Bonelord": "659 978 54 764",
@@ -111,6 +113,17 @@ def pair_parses(raw, tokens, codes):
     return ways.get(len(raw), 0)
 
 
+def runs_needed(source, target):
+    """Fewest runs copied from source, reuse allowed, that write target."""
+    count = i = 0
+    while i < len(target):
+        size = 1
+        while i + size < len(target) and target[i:i + size + 1] in source:
+            size += 1
+        count, i = count + 1, i + size
+    return count
+
+
 def main():
     rng = Random(SEED)
     books = list(BOOKS.values())
@@ -128,18 +141,26 @@ def main():
                               "distinct_shared": len(vocabulary & book_windows[k]),
                               "distinct_in_books": len(book_windows[k])}
 
+    def percent(names):
+        vocabulary = set().union(*(windows(real[n], 4) for n in names))
+        return round(100 * sum(covered(b, vocabulary, 4) for b in books) / total, 2)
+
+    out["coverage_by_key"] = {
+        "alone_percent": {name: percent([name]) for name in real},
+        "without_dms_percent": percent(["tan", "sin", "ln"]),
+        "last_five_digits_in_books": {name: sum(b.count(s[-5:]) for b in books) for name, s in real.items()}}
+
     def shared(strings):
         return len(set().union(*(windows(s, 4) for s in strings)) & book_windows[4])
 
     shuffled = [shared(["".join(rng.sample(s, len(s))) for s in real.values()]) for _ in range(10000)]
     out["control_shuffled_screens"] = {"observed": shared(real.values()), "trials": len(shuffled),
                                        "mean": round(sum(shuffled) / len(shuffled), 2), "max": max(shuffled)}
-    others = sorted(((shared(screens(n).values()), n) for n in range(2, 1000)
-                     if n % 45 and n % 180 not in (1, 179)), reverse=True)
+    others = sorted(((shared(screens(n).values()), str(n)) for n in OTHER_STARTS), reverse=True)
     out["control_other_starting_numbers"] = {
         "tested": len(others), "best": [{"start": n, "shared": v} for v, n in others[:3]],
-        "note": "same chain started from every whole number 2-999, except multiples of 45 and the "
-                "equivalents of 1 (n = 1 or 179 modulo 180)"}
+        "median": others[len(others) // 2][0],
+        "note": "same chain from 0.1 to 89.9 in steps of 0.1, except 1 and 45; larger angles only repeat these"}
 
     # The last digit on a display is rounded; the books keep the rounded digit.
     longer = screens(1, 45)
@@ -160,19 +181,21 @@ def main():
                             "occurrences_of_219961_in_books": sum(b.count(str(square)) for b in books)}
 
     inside = [i for i, b in BOOKS.items() if any(b in c for j, c in BOOKS.items() if j != i)]
+    null = [runs_needed(BOOKS["22"], "".join(rng.sample(KHAROS, len(KHAROS)))) for _ in range(1000)]
     out["assembly"] = {"books_contained_in_another": len(inside),
-                       "kharos_is_a_rearrangement_of_book_22": sorted(KHAROS) == sorted(BOOKS["22"])
-                       and KHAROS != BOOKS["22"]}
+                       "kharos": {"books_with_the_same_digits": [i for i, b in BOOKS.items() if sorted(b) == sorted(KHAROS)],
+                                  "runs_copied_from_book_22": runs_needed(BOOKS["22"], KHAROS),
+                                  "fewest_runs_for_shuffled_kharos": min(null)}}
 
-    out["speech_found_in_books"] = {who: sum(text in b for b in books) for who, text in OLD_SPEECH.items()}
+    out["speech_found_in_books"] = {who: sum(text in b for b in books) for who, text in SPEECH_IN_BOOKS.items()}
     four = set().union(*(windows(s, 4) for s in real.values()))
-    later = sum(len(windows(t, 4) & four) for t in LATER_SPEECH.values())
-    null = [sum(len(windows("".join(rng.sample(t, len(t))), 4) & four) for t in LATER_SPEECH.values())
+    matches = sum(len(windows(t, 4) & four) for t in OTHER_SPEECH.values())
+    null = [sum(len(windows("".join(rng.sample(t, len(t))), 4) & four) for t in OTHER_SPEECH.values())
             for _ in range(2000)]
-    out["later_speech"] = {"digits": sum(map(len, LATER_SPEECH.values())),
-                           "books_containing_it": sum(t in b for t in LATER_SPEECH.values() for b in books),
-                           "four_digit_matches_with_screens": later,
-                           "shuffled_at_least_as_many_percent": round(100 * sum(x >= later for x in null) / len(null), 1)}
+    out["other_speech"] = {"digits": sum(map(len, OTHER_SPEECH.values())),
+                           "books_containing_it": sum(t in b for t in OTHER_SPEECH.values() for b in books),
+                           "four_digit_matches_with_screens": matches,
+                           "shuffled_at_least_as_many_percent": round(100 * sum(x >= matches for x in null) / len(null), 1)}
 
     # The June model reads the books as two-digit codes once the dropped zeroes are annotated.
     inventory = {c for codes in CODES.values() for c in codes}

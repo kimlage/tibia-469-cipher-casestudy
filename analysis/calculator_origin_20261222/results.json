@@ -35,6 +35,21 @@
       "distinct_in_books": 1956
     }
   },
+  "coverage_by_key": {
+    "alone_percent": {
+      "tan": 21.57,
+      "sin": 18.35,
+      "dms": 4.04,
+      "ln": 22.79
+    },
+    "without_dms_percent": 61.18,
+    "last_five_digits_in_books": {
+      "tan": 59,
+      "sin": 88,
+      "dms": 0,
+      "ln": 19
+    }
+  },
   "control_shuffled_screens": {
     "observed": 103,
     "trials": 10000,
@@ -42,22 +57,23 @@
     "max": 31
   },
   "control_other_starting_numbers": {
-    "tested": 966,
+    "tested": 897,
     "best": [
       {
-        "start": 930,
-        "shared": 18
+        "start": "29.6",
+        "shared": 27
       },
       {
-        "start": 925,
-        "shared": 18
+        "start": "57.6",
+        "shared": 24
       },
       {
-        "start": 875,
-        "shared": 18
+        "start": "33.9",
+        "shared": 24
       }
     ],
-    "note": "same chain started from every whole number 2-999, except multiples of 45 and the equivalents of 1 (n = 1 or 179 modulo 180)"
+    "median": 11,
+    "note": "same chain from 0.1 to 89.9 in steps of 0.1, except 1 and 45; larger angles only repeat these"
   },
   "rounding_at_33_digits": {
     "tan": {
@@ -84,7 +100,13 @@
   },
   "assembly": {
     "books_contained_in_another": 20,
-    "kharos_is_a_rearrangement_of_book_22": true
+    "kharos": {
+      "books_with_the_same_digits": [
+        "22"
+      ],
+      "runs_copied_from_book_22": 14,
+      "fewest_runs_for_shuffled_kharos": 64
+    }
   },
   "speech_found_in_books": {
     "A Wrinkled Bonelord 1": 1,
@@ -92,11 +114,11 @@
     "Chayenne 1": 11,
     "Chayenne 2": 9
   },
-  "later_speech": {
+  "other_speech": {
     "digits": 206,
     "books_containing_it": 0,
     "four_digit_matches_with_screens": 1,
-    "shuffled_at_least_as_many_percent": 85.3
+    "shuffled_at_least_as_many_percent": 85.0
   },
   "june_two_digit_reading": {
     "codes": 99,

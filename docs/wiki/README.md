@@ -21,7 +21,7 @@ trademarks of CipSoft GmbH.*
 ## What this is
 
 The "469" puzzle is an in-game constructed numeric language spoken by Bonelords
-in *Tibia*. The corpus is **70 "books"** (Hellgate / Isle of Kings / Kharos),
+in *Tibia*. The corpus is **70 "books"** from the Hellgate library,
 each a long string of digits, plus a handful of NPC/poll phrases. This project
 tried to decode them. This wiki organizes the entire effort so it can be
 understood, audited, and built upon.
@@ -52,7 +52,7 @@ Start at the top and follow the path, or jump to what you need:
 | 17 | [Physical Library Topology](17-physical-library-topology.md) | Hellgate/Isle/Kharos public topology, H-TOP tests, and fine-topology blocker |
 | 18 | [Authorial Mechanism Model](18-authorial-mechanism-model.md) | First-principles/Knightmare mechanism prior, literal references, and hierarchical generator improvement |
 | — | [Glossary](GLOSSARY.md) | Definitions of the coined terms (Layer A/B, row0, disqualifier, …) |
-| — | [CipSoft](entities/cipsoft.md) | The external ground-truth holder — the only thing that could reopen the verdict |
+| — | [CipSoft](entities/cipsoft.md) | The developer, whose confirmation is still missing |
 
 ```mermaid
 mindmap
@@ -1181,8 +1181,9 @@ from the committed workbooks via [`scripts/`](../../scripts/README.md).
 
 ## Canonical & historical documents
 
-- **Canonical:** [docs/469_final_report.md](../469_final_report.md) — the
-  definitive document; supersedes all earlier snapshots.
+- **Current:** [Where the Digits Come From](19-calculator-origin.md), December 2026.
+- **June report, superseded:** [docs/469_final_report.md](../469_final_report.md).
+  The documents below extend it and are superseded with it.
 - **Post-final addendum:** [docs/wiki/10-lore-source-audit.md](10-lore-source-audit.md)
   and [`analysis/lore_audit_20260618/`](../../analysis/lore_audit_20260618/) —
   incorporates the 2026-06-18 lore audit as mechanism/context/watchlist

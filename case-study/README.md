@@ -160,13 +160,13 @@ Do these five things and the failure mode that wrecks most AI-assisted analysis 
 
 ## December 2026: what the method missed
 
-On 10 December 2026 a Reddit user published the source of the digits. Type `1` on a calculator set to degrees, press `tan`, `sin`, `dms`, `ln`, and the four results supply most of the books. We had claimed that "secret math" was ruled out by some fifty-six analyses. **Those analyses looked for arithmetic patterns in our own reading of the books. The one late test that compared the digits with outside number sources had 31 of them and no trigonometric value.**
+On 10 December 2026 a Reddit user published the source of the digits. Type `1` on a calculator set to degrees, press `tan`, `sin`, `dms`, `ln`, and the four results supply most of the books. We had claimed that "secret math" was ruled out by some fifty-six analyses. **Those analyses looked for arithmetic patterns in our own reading of the books. A late test did compare the digits with 31 outside number sources, and none was trigonometric.**
 
 Three habits would have helped, and they apply to any project like this one:
 
 1. **List what a closed search did not cover.** "All null" described our tests. We reported it as a property of the puzzle. A list of untested functions would have shown the gap.
-2. **Doubt your own representation as hard as other people's answers.** The refuter attacked readings of the symbol table and never asked where the table came from. It largely matched one published by a fan, which rested on a guess. Every statistic built on it inherited that guess.
-3. **Turn a clue into a test.** Our notes quoted the in-game line about "the great calculator" that helped assemble the language. We filed it as a metaphor. The literal reading, an actual calculator, was cheap to test and we did not test it.
+2. **Doubt your own representation as hard as other people's answers.** We saw that our symbol table matched one published by a fan and counted that as confirmation. We should have asked whether ours came from it. The fan's table rested on a guess, and every statistic built on ours inherited it.
+3. **Turn a clue into a test.** Our notes quoted the in-game line "It was me who assisted the great calculator to assemble the bonelords language". We used it to support the idea of copying. The literal reading, an actual calculator, was cheap to test and we did not test it.
 
 The rejections stand. No translation has passed, including the complete German one described above. The mistake was treating a well-guarded "no" to every answer we tried as knowledge of where the digits came from.
 

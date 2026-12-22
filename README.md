@@ -19,13 +19,14 @@ Until 22 December 2026 this page said the books were a solved two-digit cipher a
 
 | June 2026 claim | What the evidence shows |
 |---|---|
-| Every number system is exhausted | We never tried a tangent. Our [audit of 22 June](analysis/numeric_innovation_source_audit_20260622/reports/final_numeric_innovation_source_audit.md) tested 31 sources, including π, *e*, square roots and random number generators. Our own notes already quoted the in-game book in which "the great calculator" helps assemble the language. |
+| The number-system explanation is exhausted | We never tried a tangent. Our [audit of 22 June](analysis/numeric_innovation_source_audit_20260622/reports/final_numeric_innovation_source_audit.md) tested 31 sources, including π, *e*, square roots and random number generators. Our own notes already quoted the in-game line "It was me who assisted the great calculator to assemble the bonelords language". |
 | 99 codes map to 14 symbols with zero ambiguity | That holds only after 195 missing zeroes are put back at positions we had annotated. From the digits and the number of codes alone, 68 of the 70 books can be read in more than one way. |
-| An outside source independently confirms the symbol table | The table matches [one published by TibiaSecrets in 2024](https://www.tibiasecrets.com/article160) on 82 of the 83 codes they share. That one starts from a guess that a number spells NARCISSIST. The two are not independent, and our language statistics rest on that table. |
+| An outside source independently supports our symbols | Our table matches [the one TibiaSecrets published in 2024](https://www.tibiasecrets.com/article160) on 82 of the 83 codes they share, and our workbook lists that article as a source. The article starts from a guess that a number spells NARCISSIST. Our language statistics rest on that table. |
 | The books are provably free of any message | Copying makes a text compressible whether or not the original pieces meant something. The calculator is the real reason to doubt a message. We cannot rule out meaning in the order of the pieces. |
-| The books and the spoken phrases are two unrelated ciphers | Both numeric lines spoken by A Wrinkled Bonelord, and Chayenne's 2009 reply, occur digit for digit in the books. Later phrases, such as Knightmare's and Avar Tar's poem, do not, and show no trace of the four results. Their origin is unknown. |
+| The books and the spoken phrases are two unrelated ciphers | The split holds only in part. The two long strings spoken by A Wrinkled Bonelord occur digit for digit in the books, as does Chayenne's 2009 reply. Other phrases, such as Knightmare's and Avar Tar's poem, do not, and show no trace of the four results. Their origin is unknown. |
+| The Kharos text mixes book 2 or 13 with new digits | It has exactly the digits of book 22, in another order. |
 
-**What still holds.** Twenty books sit whole inside another book, and the Kharos text is book 22 rearranged. No published translation, German or English, has passed a test. [Full account and controls](docs/wiki/19-calculator-origin.md)
+**What still holds.** Twenty books sit whole inside another book. No published translation, German or English, has passed a test. [Full account and controls](docs/wiki/19-calculator-origin.md)
 
 ## Why "469"?
 
@@ -33,7 +34,7 @@ Until 22 December 2026 this page said the books were a solved two-digit cipher a
 
 ## Check it yourself
 
-With Python 3 and no other packages, in about five seconds:
+With Python 3 and no other packages, in a few seconds:
 
 ```sh
 python3 analysis/calculator_origin_20261222/verify.py
@@ -42,11 +43,12 @@ python3 analysis/calculator_origin_20261222/leftovers.py
 
 ## What is still open
 
-- Who built the books, and on which calculator. The paper finds that Windows 98 shows exactly these 33 digits. We have not run it ourselves.
+- About 35% of the digits lie in fragments too short to attribute with confidence. They fit the same four results better than any alternative we tried.
+- Who built the books, and on which calculator. The paper ran Windows 98 in an emulator and it shows exactly these 33 digits. No other old version was tested, and we have not run it ourselves.
 - How the author chose where to cut and in what order to paste.
 - Where the later phrases come from, and whether the name 469 refers to the square.
 
-A dated original, a statement from CipSoft or a passage whose meaning can be checked independently would settle some of this. [Open an issue](https://github.com/kimlage/tibia-469-cipher-casestudy/issues) if you have one.
+An older original, a statement from CipSoft or a passage whose meaning can be checked independently would settle some of this. [Open an issue](https://github.com/kimlage/tibia-469-cipher-casestudy/issues) if you have one.
 
 ## What is in this repository
 

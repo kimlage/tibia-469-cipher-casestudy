@@ -16,8 +16,8 @@ repository is not an actively developed tool, but corrections are welcome.
   matters more than tidiness.
 - **Reproduction reports.** If you re-run the audit pipeline and get different
   numbers, that is a first-class contribution. Say what you ran and what you got.
-- **New primary evidence.** A statement from CipSoft, a dated version of the books,
-  a recording from the game, or a rule fixed in advance that predicts where a book
+- **New primary evidence.** A statement from CipSoft, a version of the books
+  older than the 2004 and 2005 copies, a recording from the game, or a rule fixed in advance that predicts where a book
   was cut. If you have a primary, citable source (not a fan decode, not an LLM
   output), open an issue.
 
