@@ -11,6 +11,8 @@ source_refs: [web-sources-cited-in-page]
 
 # 7. External Sources & Falsified Solutions
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← Attempts & Dead Ends](06-attempts-and-dead-ends.md) · [Wiki home](README.md) · Next: [Lessons & Process →](08-lessons-and-process.md)
 
 ---

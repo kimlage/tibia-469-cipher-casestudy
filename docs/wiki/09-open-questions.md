@@ -11,6 +11,8 @@ source_refs: [docs/469_final_report.md]
 
 # 9. Open Questions & The Only Unlock
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← Lessons & Process](08-lessons-and-process.md) · [Wiki home](README.md) · Next: [Lore Source Audit →](10-lore-source-audit.md)
 
 ---

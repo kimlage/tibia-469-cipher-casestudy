@@ -13,6 +13,8 @@ source_refs:
 
 # 15. Source-Inspiration Model
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Eye/Blink Arity Model](14-eye-blink-arity-model.md) . [Wiki home](README.md)
 
 ---

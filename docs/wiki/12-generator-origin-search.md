@@ -11,6 +11,8 @@ source_refs: [analysis/generator_search_20260618]
 
 # 12. Generator-Origin Search
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Mechanism & Origin Model](11-mechanism-origin-model.md) . [Wiki home](README.md) . [Mechanical Origin Model v1 ->](13-mechanical-origin-model-v1.md)
 
 ---

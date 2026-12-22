@@ -4,20 +4,14 @@ page_type: root_index
 context: bonelord-469
 visibility: public_candidate
 status: closed
-updated_at: 2026-06-21
+updated_at: 2026-12-22
 ---
 
 # The Bonelord "469" Cipher — Project Wiki
 
-> A consolidated, navigable record of every approach tried, every result
-> verified, and the honest final state of decoding the Tibia Bonelord numeric
-> "language" known as **469**.
->
-> **Status: CLOSED (2026-06-13).** Two findings are accepted; the book layer is
-> verified non-linguistic; the only remaining unlock is external CipSoft ground
-> truth. **This wiki is the published record.** The canonical, full-evidence
-> document is the **[final report](../469_final_report.md)**; this wiki is its
-> browsable, page-by-page companion.
+**The 70 Hellgate books are pieces of a calculator's output, copied, cut and shuffled.** Players published the key sequence in December 2026. Start with [Where the Digits Come From](19-calculator-origin.md), which also lists what this project got wrong.
+
+**Pages 1 to 18 are the June 2026 study, kept as written.** They describe the books as a two-digit cipher that had been solved. That account is superseded. The records of failed attempts and rejected translations remain useful. The [June report](../469_final_report.md) holds the evidence behind them.
 
 *Not affiliated with or endorsed by CipSoft GmbH; Tibia and Bonelord are
 trademarks of CipSoft GmbH.*
@@ -38,6 +32,7 @@ Start at the top and follow the path, or jump to what you need:
 
 | # | Page | What it covers |
 |---|------|----------------|
+| 19 | [**Where the Digits Come From**](19-calculator-origin.md) | **Current finding, December 2026:** the calculator, the controls and the corrections |
 | 1 | [The 469 Puzzle](01-the-469-puzzle.md) | What 469 is, the lore, the corpus, why it's hard |
 | 2 | [Data & Method](02-data-and-method.md) | The databases, the 70 books, the digit→symbol mechanism, how claims were verified |
 | 3 | [The Two-Cipher Finding](03-two-cipher-systems.md) | **Core result:** phrases and books use *different* systems |
@@ -67,6 +62,7 @@ mindmap
     Method
       02 Data and method
     Findings
+      19 Calculator origin
       03 Two ciphers
       04 Phrase codebook
       05 Books non-linguistic
@@ -90,7 +86,7 @@ mindmap
       CipSoft
 ```
 
-## The bottom line in three sentences
+## The June bottom line, now superseded
 
 1. **There are two different ciphers.** The NPC *phrases* are a variable-length digit-group **word-code** (partially crackable); the 70 *books* are a separate fixed-2-digit **symbol** system. They are not the same code. → [page 3](03-two-cipher-systems.md)
 2. **The phrase codebook is real but small** (10 words; 6 codes attested in-DB + 7 reconstructed; only one code generalizes across phrases) and is validated only against the project's own decoder, not against CipSoft-attested text. → [page 4](04-phrase-codebook.md)

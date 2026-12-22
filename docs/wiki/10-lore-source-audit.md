@@ -11,6 +11,8 @@ source_refs: [analysis/lore_audit_20260618, analysis/lore_audit_20260618/deep_ve
 
 # 10. Lore Source Audit
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Open Questions](09-open-questions.md) . [Wiki home](README.md) . Next: [Mechanism & Origin Model ->](11-mechanism-origin-model.md)
 
 ---

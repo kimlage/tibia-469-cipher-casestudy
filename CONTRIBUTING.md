@@ -1,26 +1,25 @@
 # Contributing
 
-**This project is closed.** The 469 decode effort reached a verified verdict
-(the 70-book corpus is non-linguistic — see
-[docs/469_final_report.md](docs/469_final_report.md)), and no further internal
-decode work is warranted. The repository is published as an **archival case
-study** in honest, adversarially-verified analysis, not as an actively developed
-tool. Please set expectations accordingly.
+**This is an archival study, corrected in December 2026.** The 70 books are pieces
+of a calculator's output ([current account](docs/wiki/19-calculator-origin.md)). The
+June 2026 conclusion that they were a solved two-digit cipher was wrong. The
+repository is not an actively developed tool, but corrections are welcome.
 
 ## What is welcome
 
 - **Corrections.** If a number, citation, or claim is wrong or unsupported by
-  the committed evidence in [`analysis/audit_20260609/`](analysis/audit_20260609/),
+  the committed evidence in
+  [`analysis/calculator_origin_20261222/`](analysis/calculator_origin_20261222/README.md)
+  or [`analysis/audit_20260609/`](analysis/audit_20260609/),
   open an issue or PR with the specific file/line and the corrected value. The
   project keeps an explicit corrections ledger (final report §7) — accuracy
   matters more than tidiness.
 - **Reproduction reports.** If you re-run the audit pipeline and get different
   numbers, that is a first-class contribution. Say what you ran and what you got.
-- **The one thing that could reopen the verdict:** **CipSoft-attested ground
-  truth** — an official book→plaintext pair, an official symbol/code table, or a
-  new officially-glossed phrase long enough to test the book map. If you have a
-  primary, citable source (not a fan decode, not an LLM output), open an issue.
-  The `row0` mechanical model is the validated substrate to test it against.
+- **New primary evidence.** A statement from CipSoft, a dated version of the books,
+  a recording from the game, or a rule fixed in advance that predicts where a book
+  was cut. If you have a primary, citable source (not a fan decode, not an LLM
+  output), open an issue.
 
 ## What is out of scope
 

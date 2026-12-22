@@ -11,6 +11,8 @@ source_refs: [AGENTS.md]
 
 # 8. Lessons & Process
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← External Sources](07-external-sources.md) · [Wiki home](README.md) · Next: [Open Questions →](09-open-questions.md)
 
 ---

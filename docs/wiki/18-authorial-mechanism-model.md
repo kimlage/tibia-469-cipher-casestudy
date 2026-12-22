@@ -95,6 +95,8 @@ source_refs:
 
 # 18. Authorial Mechanism Model
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Physical Library Topology](17-physical-library-topology.md) . [Wiki home](README.md)
 
 ---

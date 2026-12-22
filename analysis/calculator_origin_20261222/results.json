@@ -1,0 +1,121 @@
+{
+  "screens": {
+    "tan": "0174550649282175857651288952197278",
+    "sin": "304648349434350816709042159561145",
+    "dms": "109673405796366294015255177442012",
+    "ln": "911800364672435345275601996847709"
+  },
+  "coverage": {
+    "4": {
+      "digits": 7311,
+      "percent": 64.91,
+      "books_with_a_match": 70,
+      "distinct_shared": 103,
+      "distinct_in_books": 984
+    },
+    "5": {
+      "digits": 5540,
+      "percent": 49.19,
+      "books_with_a_match": 70,
+      "distinct_shared": 85,
+      "distinct_in_books": 1315
+    },
+    "6": {
+      "digits": 4025,
+      "percent": 35.74,
+      "books_with_a_match": 69,
+      "distinct_shared": 73,
+      "distinct_in_books": 1571
+    },
+    "8": {
+      "digits": 1958,
+      "percent": 17.38,
+      "books_with_a_match": 66,
+      "distinct_shared": 52,
+      "distinct_in_books": 1956
+    }
+  },
+  "control_shuffled_screens": {
+    "observed": 103,
+    "trials": 10000,
+    "mean": 13.87,
+    "max": 31
+  },
+  "control_other_starting_numbers": {
+    "tested": 966,
+    "best": [
+      {
+        "start": 930,
+        "shared": 18
+      },
+      {
+        "start": 925,
+        "shared": 18
+      },
+      {
+        "start": 875,
+        "shared": 18
+      }
+    ],
+    "note": "same chain started from every whole number 2-999, except multiples of 45 and the equivalents of 1 (n = 1 or 179 modulo 180)"
+  },
+  "rounding_at_33_digits": {
+    "tan": {
+      "display_ends": "2197278",
+      "in_books": 33,
+      "unrounded_digits": "2197278",
+      "unrounded_in_books": 33
+    },
+    "ln": {
+      "display_ends": "6847709",
+      "in_books": 5,
+      "unrounded_digits": "6847708",
+      "unrounded_in_books": 0
+    }
+  },
+  "square_of_469": {
+    "value": 219961,
+    "modulo_180": 1,
+    "modulo_360": 1,
+    "same_four_screens": true,
+    "three_digit_numbers_with_square_1_modulo_180": 40,
+    "share_percent": 4.4,
+    "occurrences_of_219961_in_books": 0
+  },
+  "assembly": {
+    "books_contained_in_another": 20,
+    "kharos_is_a_rearrangement_of_book_22": true
+  },
+  "speech_found_in_books": {
+    "A Wrinkled Bonelord 1": 1,
+    "A Wrinkled Bonelord 2": 6,
+    "Chayenne 1": 11,
+    "Chayenne 2": 9
+  },
+  "later_speech": {
+    "digits": 206,
+    "books_containing_it": 0,
+    "four_digit_matches_with_screens": 1,
+    "shuffled_at_least_as_many_percent": 85.3
+  },
+  "june_two_digit_reading": {
+    "codes": 99,
+    "tokens": 5729,
+    "books_with_a_single_parse": [
+      "38",
+      "63"
+    ],
+    "books_with_several_parses": 68,
+    "median_parses": 50116
+  },
+  "june_symbol_table": {
+    "codes_in_both": 83,
+    "same_symbol": 82,
+    "different": {
+      "58": {
+        "article_160": "T",
+        "june_table": "E"
+      }
+    }
+  }
+}
