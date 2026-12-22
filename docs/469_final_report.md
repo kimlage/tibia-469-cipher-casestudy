@@ -1,5 +1,7 @@
 # The Tibia "469" Bonelord Cipher — Final Report
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](wiki/19-calculator-origin.md)
+
 **Date:** 2026-06-10 • **Status:** FINAL. This document supersedes and consolidates all prior status documents (`docs/469_frozen_deliverable_2026-06-01.md`, `docs/plans/iter791_status_reset_2026-06-01.md`, `docs/wiki/`). It records the complete history of the decode effort, the full evidence stack that **definitively falsifies a natural-language translation of the 70-book corpus**, every attack executed (including the final channel closures of 2026-06-10), the honest corrections made along the way, and exact reproduction paths for every number.
 
 *Not affiliated with or endorsed by CipSoft GmbH; Tibia and Bonelord are trademarks of CipSoft GmbH.*

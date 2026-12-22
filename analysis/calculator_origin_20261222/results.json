@@ -1,0 +1,143 @@
+{
+  "screens": {
+    "tan": "0174550649282175857651288952197278",
+    "sin": "304648349434350816709042159561145",
+    "dms": "109673405796366294015255177442012",
+    "ln": "911800364672435345275601996847709"
+  },
+  "coverage": {
+    "4": {
+      "digits": 7311,
+      "percent": 64.91,
+      "books_with_a_match": 70,
+      "distinct_shared": 103,
+      "distinct_in_books": 984
+    },
+    "5": {
+      "digits": 5540,
+      "percent": 49.19,
+      "books_with_a_match": 70,
+      "distinct_shared": 85,
+      "distinct_in_books": 1315
+    },
+    "6": {
+      "digits": 4025,
+      "percent": 35.74,
+      "books_with_a_match": 69,
+      "distinct_shared": 73,
+      "distinct_in_books": 1571
+    },
+    "8": {
+      "digits": 1958,
+      "percent": 17.38,
+      "books_with_a_match": 66,
+      "distinct_shared": 52,
+      "distinct_in_books": 1956
+    }
+  },
+  "coverage_by_key": {
+    "alone_percent": {
+      "tan": 21.57,
+      "sin": 18.35,
+      "dms": 4.04,
+      "ln": 22.79
+    },
+    "without_dms_percent": 61.18,
+    "last_five_digits_in_books": {
+      "tan": 59,
+      "sin": 88,
+      "dms": 0,
+      "ln": 19
+    }
+  },
+  "control_shuffled_screens": {
+    "observed": 103,
+    "trials": 10000,
+    "mean": 13.87,
+    "max": 31
+  },
+  "control_other_starting_numbers": {
+    "tested": 897,
+    "best": [
+      {
+        "start": "29.6",
+        "shared": 27
+      },
+      {
+        "start": "57.6",
+        "shared": 24
+      },
+      {
+        "start": "33.9",
+        "shared": 24
+      }
+    ],
+    "median": 11,
+    "note": "same chain from 0.1 to 89.9 in steps of 0.1, except 1 and 45; larger angles only repeat these"
+  },
+  "rounding_at_33_digits": {
+    "tan": {
+      "display_ends": "2197278",
+      "in_books": 33,
+      "unrounded_digits": "2197278",
+      "unrounded_in_books": 33
+    },
+    "ln": {
+      "display_ends": "6847709",
+      "in_books": 5,
+      "unrounded_digits": "6847708",
+      "unrounded_in_books": 0
+    }
+  },
+  "square_of_469": {
+    "value": 219961,
+    "modulo_180": 1,
+    "modulo_360": 1,
+    "same_four_screens": true,
+    "three_digit_numbers_with_square_1_modulo_180": 40,
+    "share_percent": 4.4,
+    "occurrences_of_219961_in_books": 0
+  },
+  "assembly": {
+    "books_contained_in_another": 20,
+    "kharos": {
+      "books_with_the_same_digits": [
+        "22"
+      ],
+      "runs_copied_from_book_22": 14,
+      "fewest_runs_for_shuffled_kharos": 64
+    }
+  },
+  "speech_found_in_books": {
+    "A Wrinkled Bonelord 1": 1,
+    "A Wrinkled Bonelord 2": 6,
+    "Chayenne 1": 11,
+    "Chayenne 2": 9
+  },
+  "other_speech": {
+    "digits": 206,
+    "books_containing_it": 0,
+    "four_digit_matches_with_screens": 1,
+    "shuffled_at_least_as_many_percent": 85.0
+  },
+  "june_two_digit_reading": {
+    "codes": 99,
+    "tokens": 5729,
+    "books_with_a_single_parse": [
+      "38",
+      "63"
+    ],
+    "books_with_several_parses": 68,
+    "median_parses": 50116
+  },
+  "june_symbol_table": {
+    "codes_in_both": 83,
+    "same_symbol": 82,
+    "different": {
+      "58": {
+        "article_160": "T",
+        "june_table": "E"
+      }
+    }
+  }
+}

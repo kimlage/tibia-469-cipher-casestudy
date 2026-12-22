@@ -10,6 +10,8 @@ moc_parent: README.md
 
 # CipSoft GmbH
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](../19-calculator-origin.md)
+
 **CipSoft GmbH** is the German studio that develops and operates *Tibia*, the
 MMORPG in which the Bonelord "469" cipher appears. CipSoft authored the source
 material this project studies: the 70 Bonelord books, the NPC phrases, and the

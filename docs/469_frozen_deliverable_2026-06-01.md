@@ -1,5 +1,7 @@
 # Bonelord "469" — Frozen Deliverable (Accepted Artifact)
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](wiki/19-calculator-origin.md)
+
 > ⚠️ **Historical snapshot — superseded by [docs/469_final_report.md](469_final_report.md) (2026-06-10).** Retained for provenance. Some figures here predate the 2026-06-09 audit corrections — e.g. the χ² values 4292/4656/9817 were recomputed to **4296/4850/9408**, the "13-entry codebook" is more precisely **6 attested in-DB + 7 reconstructed**, and the `054` "see" variant does **not** exist in the DB. **Trust the final report wherever they differ.**
 
 **Date:** 2026-06-01  •  **Status:** FROZEN. The 2026-06-01 follow-through round produced **NO net-new semantic ground truth** (no book-crib, no new attested phrase pair, no external BENNA gloss). The result is a confirmed **NEGATIVE / plateau**, plus one structural fix (12-book reconstruction now clean 70/70). What follows is the accepted, **verified-only** content; everything the adversarial verifier rejected is excluded.

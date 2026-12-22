@@ -11,6 +11,8 @@ source_refs: [analysis/mechanism_model_20260618, analysis/lore_audit_20260618]
 
 # 11. Mechanism & Origin Model
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Lore Source Audit](10-lore-source-audit.md) . [Wiki home](README.md) . Next: [Generator-Origin Search ->](12-generator-origin-search.md)
 
 ---

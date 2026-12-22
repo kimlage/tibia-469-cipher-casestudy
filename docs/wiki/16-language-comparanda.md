@@ -12,6 +12,8 @@ source_refs:
 
 # 16. Language Comparanda
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Source-Inspiration Model](15-source-inspiration-model.md) . [Wiki home](README.md)
 
 ---

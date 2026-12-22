@@ -11,6 +11,8 @@ source_refs: [bonelord_operational.sqlite, row0_code_symbol_counts, row0_code_sy
 
 # 2. Data & Method
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← The 469 Puzzle](01-the-469-puzzle.md) · [Wiki home](README.md) · Next: [The Two-Cipher Finding →](03-two-cipher-systems.md)
 
 ---

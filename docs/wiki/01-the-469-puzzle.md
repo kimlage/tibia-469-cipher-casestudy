@@ -11,6 +11,8 @@ source_refs: [sheet__books, in-game-lore]
 
 # 1. The 469 Puzzle
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← Wiki home](README.md) · Next: [Data & Method →](02-data-and-method.md)
 
 ---

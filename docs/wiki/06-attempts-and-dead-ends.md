@@ -11,6 +11,8 @@ source_refs: [docs/plans]
 
 # 6. Attempts & Dead Ends
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← The Book Layer is Non-Linguistic](05-book-layer-non-linguistic.md) · [Wiki home](README.md) · Next: [External Sources →](07-external-sources.md)
 
 ---

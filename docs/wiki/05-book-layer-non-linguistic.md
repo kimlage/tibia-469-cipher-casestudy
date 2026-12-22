@@ -11,6 +11,8 @@ source_refs: [audit_20260609/main_audit.out, audit_20260609/dedup_canonical]
 
 # 5. The Book Layer is Non-Linguistic
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← The Phrase Codebook](04-phrase-codebook.md) · [Wiki home](README.md) · Next: [Attempts & Dead Ends →](06-attempts-and-dead-ends.md)
 
 ---

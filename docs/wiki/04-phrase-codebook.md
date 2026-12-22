@@ -11,6 +11,8 @@ source_refs: [rosetta_digit_word_anchors, phrase_level_gt_gate_items]
 
 # 4. The Phrase Codebook (Accepted Deliverable)
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← The Two-Cipher Finding](03-two-cipher-systems.md) · [Wiki home](README.md) · Next: [The Book Layer is Non-Linguistic →](05-book-layer-non-linguistic.md)
 
 ---

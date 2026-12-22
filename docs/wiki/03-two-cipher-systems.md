@@ -11,6 +11,8 @@ source_refs: [rosetta_wordcode_occurrences, row0_code_symbol_counts]
 
 # 3. The Two-Cipher Finding
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [← Data & Method](02-data-and-method.md) · [Wiki home](README.md) · Next: [The Phrase Codebook →](04-phrase-codebook.md)
 
 ---

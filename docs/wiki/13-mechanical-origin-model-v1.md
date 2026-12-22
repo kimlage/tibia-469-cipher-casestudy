@@ -83,6 +83,8 @@ source_refs:
 
 # 13. Mechanical Origin Model v1
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Generator-Origin Search](12-generator-origin-search.md) . [Wiki home](README.md)
 
 ---

@@ -6,6 +6,10 @@
 
 ---
 
+> **Added on 22 December 2026.** The books turned out to be pieces of a calculator's output, and this project missed it. The method below correctly rejected false translations. It also declared the number systems exhausted without ever trying a tangent. [What the method missed](#december-2026-what-the-method-missed) · [Current findings](../docs/wiki/19-calculator-origin.md)
+
+---
+
 > **Disclaimer.** This is an independent research case study. It is **not affiliated with, authorized by, or endorsed by CipSoft GmbH.** "Tibia" and "Bonelord" are trademarks of CipSoft GmbH, used here nominatively to identify the puzzle under study. No game assets, data files, or book corpora are reproduced; everything below is derived statistics, small re-typeset illustrative tables, and the handful of short phrase fragments already discussed publicly by the player community.
 
 ---
@@ -153,6 +157,18 @@ Strip away Tibia and Bonelords and you're left with a pattern that shows up ever
 5. **Measure outcome, not activity.** Iterations, dashboards, and table counts feel like progress and aren't. Keep an Outcome Ledger of the thing you actually want, and let "negative / plateau confirmed" be a respectable, logged result.
 
 Do these five things and the failure mode that wrecks most AI-assisted analysis — *confidently shipping pareidolia* — gets very hard to fall into. That, not the cipher, is the deliverable.
+
+## December 2026: what the method missed
+
+On 10 December 2026 a Reddit user published the source of the digits. Type `1` on a calculator set to degrees, press `tan`, `sin`, `dms`, `ln`, and the four results supply most of the books. We had claimed that "secret math" was ruled out by some fifty-six analyses. **Those analyses looked for arithmetic patterns in our own reading of the books. A late test did compare the digits with 31 outside number sources, and none was trigonometric.**
+
+Three habits would have helped, and they apply to any project like this one:
+
+1. **List what a closed search did not cover.** "All null" described our tests. We reported it as a property of the puzzle. A list of untested functions would have shown the gap.
+2. **Doubt your own representation as hard as other people's answers.** We saw that our symbol table matched one published by a fan and counted that as confirmation. We should have asked whether ours came from it. The fan's table rested on a guess, and every statistic built on ours inherited it.
+3. **Turn a clue into a test.** Our notes quoted the in-game line "It was me who assisted the great calculator to assemble the bonelords language". We used it to support the idea of copying. The literal reading, an actual calculator, was cheap to test and we did not test it.
+
+The rejections stand. No translation has passed, including the complete German one described above. The mistake was treating a well-guarded "no" to every answer we tried as knowledge of where the digits came from.
 
 ## The takeaway
 

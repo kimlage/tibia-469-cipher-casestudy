@@ -13,6 +13,8 @@ source_refs:
 
 # 14. Eye/Blink Arity Model
 
+> **Superseded in December 2026.** The books are pieces of a calculator's output, not a two-digit cipher. The text below is kept as written in June. [What changed](19-calculator-origin.md)
+
 [<- Mechanical Origin Model v1](13-mechanical-origin-model-v1.md) . [Wiki home](README.md)
 
 ---
